@@ -1,0 +1,190 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+ 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Registration form</title> 
+    <style> 
+         body{ 
+            background-color:#eee; 
+        } 
+        .field h2{ 
+            text-align: center; 
+        } 
+        .field { 
+            width: 300px; 
+            height: 530px; 
+            background-color:white; 
+            color:black; 
+            justify-content: center; 
+            text-align: left; 
+            box-shadow:0 .1rem .2rem rgba(0,0,0,0.5); 
+        } 
+        form{ 
+            justify-content:left; 
+            
+        } 
+        .box{ 
+            background-color:rgb(216, 216, 73); 
+            height:10px; 
+            width:550px; 
+            margin-top: 0px; 
+             margin-bottom: 5px; 
+        } 
+        .box h2{ 
+            color: black; 
+            margin-bottom: 5px; 
+        } 
+        * 
+        { 
+            box-sizing:border-box; 
+            color:black; 
+        } 
+        .field .btn { 
+            font-weight: bolder; 
+            border: 0px; 
+            padding: 3px; 
+            align-items: center; 
+            justify-content: center; 
+            font-size: larger; 
+            background-color:rgb(216, 216, 73); 
+            color: white; 
+        }  
+        .field .b{ 
+            text-align: center; 
+            background-color:rgb(216, 216, 73); 
+        } 
+ 
+    </style> 
+    <script> 
+        function validation() { 
+            var a = document.getElementById("n1"); 
+            var c = document.getElementById("n3"); 
+            var d = document.getElementById("n4"); 
+            var e = document.getElementById("n5"); 
+            var f = document.getElementById("n6"); 
+            var g = document.getElementById("n7"); 
+            var i = document.getElementById("n8"); 
+            var j = document.getElementById("n9"); 
+            var k = document.getElementById("n10"); 
+            var l = document.getElementById("n11"); 
+            var n = document.getElementById("n12"); 
+ if(a.value.length < 2||a.value.length > 20) 
+         { 
+        alert("Name length should more than 2 and less than 21:"); 
+           return false; 
+           } 
+          else if(d.value === "") 
+            { 
+            alert("please select your gender!") 
+             return false; 
+            } 
+           else if(!f.value.match(/^[1-9][0-9]{9}$/)) 
+            { 
+             alert("Contact number must be 10 digits:"); 
+             return false; 
+            } 
+           else if(!n.value.match(/^[1-9]{6}$/)) 
+            { 
+            alert("plase Zipcode enter must be 6 digits:"); 
+             return false; 
+            } 
+           else if(!c.value.match(/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/)) 
+            { 
+             alert("Please enter a valid email!"); 
+             return false; 
+            } 
+          else if(i.value != j.value) 
+               { 
+ alert("please enetr same password"); 
+             return false; 
+            } 
+            else{ 
+           return true; 
+       } 
+ 
+        } 
+ 
+    </script> 
+    </head> 
+    <body> 
+    <center text-align="left"> 
+         
+        <div class="n"> 
+            <fieldset class="field"> 
+            <form name="registration" onsubmit="return validation()" autocomplete="off" 
+action="v.html"> 
+                 
+                    <div class="box"></div> 
+                    <h2>Registration Form</h2> 
+                    <tabel> 
+                        <tr> 
+            <td><label for="Name">Name:</label> 
+            </td> 
+            <td><input type="text" id="n1" placeholder="your name" Required></td><br><br> 
+            </tr> 
+            <tr> 
+ 
+                  <td><label for="Email"></label>Email:</td>   
+                  <td><input type="email" id="n3" placeholder="your email" Required></td><br><br> 
+            </tr> 
+            <tr> 
+                   <td><label for="Male" >Male</label></td> 
+                   <td> <input type="radio" id="n4" name="r1" ></td> 
+                    <td><label for="female">Female</label></td> 
+                    <td><input type="radio" id="n5" name="r1" ></td><br><br> 
+                    </tr> 
+                    <tr> 
+ 
+                    <td><label for="Contact No.">Contact No.</label></td> 
+                    <td> <input type="text" id="n6" Required></td><br><br> 
+                    </tr> 
+                   <tr> 
+                    <td><label for="password">Password:</label></td> 
+                    <td><input type="password" id="n8" required></td><br><br> 
+                    </tr> 
+                    <tr> 
+                     
+                    <td><label for="Confirm password">Confirm password:</label></td> 
+                    <td><input type="password" id="n9"><br><br> 
+                        </td> 
+                        </tr> 
+                        <tr> 
+                   <td><label for="Address">Address:</label></td><br> 
+                    <textarea cols="25" rows="3"  id="n10" placeholder="enter your address" required> 
+                    </textarea><br><br> 
+                    <tr> 
+                    <td><label for="language">language:</label></td> 
+                    <td><select id="n11"> 
+                         
+                        <option>select language</option> 
+                        <option>English</option> 
+                        <option>Hindi</option> 
+                        <option>Gujarati</option> 
+                        </select></td><br><br> 
+                        </tr> 
+                    <tr> 
+                        <td><label for="Zip code">Zip code:</label> 
+                        </td> 
+                     
+                    <td></td><input type="text" id="n12" required></tr><br><br> 
+                   </tr> 
+                   <div class="b"> 
+                   <tr> 
+                     
+                    <td><input type="submit" value="Register" id="n13" class="btn" required></td> 
+                    </tr> 
+                    </div> 
+                    </tabel> 
+                 
+                
+             
+            </form> 
+        </fieldset> 
+        </div> 
+    </center> 
+ 
+</body> 
+ 
+</html>

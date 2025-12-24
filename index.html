@@ -1,0 +1,350 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Stationary products</title> 
+<style> 
+:root{ 
+    --black:black; 
+    --black:#130f40; 
+    --light-color:#666; 
+    --box-shadow:0 .1rem .5rem rgba(0,0,0,1); 
+    --border:1rem solid rgba(0,0,0,1); 
+    --outline:1rem solid rgba(0,0,0,1); 
+} 
+html{ 
+    font-size: 62.5%; 
+    overflow-x:hidden; 
+    scroll-behavior: smooth; 
+} 
+body{ 
+    background-color: #eee; 
+} 
+.header{ 
+    border: 0px solid; 
+    position: fixed; 
+    color:#e6d3d3;  
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 2rem 9%; 
+    box-shadow:var(--box-shadow); 
+} 
+.header .logo{ 
+    font-size: 2.5rem; 
+    font-weight: bolder; 
+    color:#ebd3d3;
+} 
+.navbar a{
+    font-size: 1.6rem;
+    margin-left: 2rem;
+    color:#ebd3d3;
+}
+* 
+{ 
+    text-decoration:none; 
+    box-sizing:border-box;
+} 
+.home{ 
+    display:flex; 
+    justify-content: center; 
+    background-image: url("https://www.shutterstock.com/shutterstock/photos/2326193135/display_1500/stock-photo-school-backpack-with-stationery-on-table-against-light-background-banner-for-design-2326193135.jpg");
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    height: 350px;  
+} 
+.home .content{ 
+    padding-top:80px ; 
+    color:rgb(54, 52, 52);  
+     
+ 
+} 
+.content h5{ 
+    font-weight: bolder; 
+    font-size:33px; 
+    font-style: italic; 
+    font-family:'Times New Roman', Times, serif; 
+    margin-left:700px ; 
+    margin-bottom: 0px; 
+} 
+.content p{ 
+    font-weight: lighter; 
+    font-size: 20px; 
+    font-style: italic; 
+    color:rgb(58, 58, 57); 
+    margin-left:700px ; 
+} 
+ 
+.box img{ 
+    width: 230px; 
+    height:200px; 
+    object-fit: cover; 
+    margin: 1rem 0; 
+} 
+.home .btn{ 
+    border-radius: 20px; 
+    font-size: 4.0rem; 
+    color: #e6d3d3; 
+    padding: 5px; 
+    background-color:rgba(6, 6, 6,0.5); 
+    margin-left: 700px; 
+     
+} 
+.container { 
+    font-size: large; 
+    color: #e6d3d3; 
+    text-align: center; 
+    align-items: center; 
+    justify-content:flex-end; 
+    margin-top: 0.01rem; 
+} 
+.container .btn{ 
+    margin-bottom:500px; 
+} 
+.heading span{ 
+    background-color:rgb(216, 216, 73); 
+    color: white; 
+    padding: 0.5rem; 
+} 
+.heading{ 
+    padding: 2rem 0; 
+    text-align: center; 
+    padding-bottom: 3rem; 
+    font-size: 2rem; 
+    color:#666; 
+} 
+.n img{ 
+    object-fit: cover; 
+    height: 200px; 
+    width: 200px; 
+} 
+.new .h{ 
+    display:grid; 
+    grid-template-columns: 20% 20% 20% 20% 20%; 
+     
+} 
+.new .h .n{ 
+    background: #fff; 
+    text-align: center; 
+    box-shadow: var(--box-shadow); 
+    height: 225px; 
+    width: 200px; 
+ 
+} 
+.new .h .n:hover 
+{ 
+    box-shadow: 2px 2px 2px 2px solid var(--black); 
+} 
+.h .n .label 
+{ 
+    background-color:rgb(216, 216, 73); 
+    color:white; 
+    margin-top: auto; 
+    font-size: 20px; 
+    font-weight: bolder; 
+    height: 25px; 
+} 
+.products .box-container 
+{ 
+    display:grid; 
+    grid-template-columns: 25% 25% 25% 25%; 
+} 
+.products .box-container .box{ 
+    background: #fff; 
+    text-align: center; 
+    box-shadow: var(--box-shadow); 
+    height:450px; 
+    width: 250px; 
+ 
+} 
+.products .box-container .box:hover 
+{ 
+    box-shadow: 2px 2px 2px 2px solid var(--black); 
+} 
+.products .box-container .box h3{ 
+    font-size: 2.5rem; 
+    line-height:1.8; 
+    color: var(--black); 
+} 
+.products .box-container .box p{ 
+    font-size: 1.5rem; 
+    line-height:1.8; 
+    padding: 1rem,0; 
+    color: var(--light-color); 
+} 
+.box .b{ 
+    font-size: medium; 
+    width:100%; 
+    height: 25px; 
+    text-align: center; 
+    font-weight: bolder; 
+    background-color:rgb(216, 216, 73); 
+    
+} 
+.box .b .btn{ 
+    color: #fff; 
+} 
+.products .box-container .box h4{ 
+    font-size: 2.5rem; 
+    color:#666; 
+} 
+.new h1{ 
+    padding: 2rem 0; 
+    text-align: center; 
+    padding-bottom: 3rem; 
+    font-size: 2rem; 
+    color:#666; 
+    
+} 
+.new span{ 
+    background-color:rgb(216, 216, 73); 
+    color:white; 
+    padding: 0.5rem; 
+} 
+.navbar{ 
+    font-size: medium; 
+    padding: 2px; 
+    row-gap: 2.5rem; 
+     
+} 
+.header{ 
+    background-color:rgba(6, 6, 6,0.5); 
+    color: #ebd3d3;  
+} 
+.new{ 
+    padding-left: 10px; 
+    padding-right: 10px; 
+     
+} 
+.products{ 
+    padding-left: 10px; 
+    padding-right: 10px; 
+} 
+.logo{ 
+    color:#ebd3d3; 
+} 
+.active{ 
+    color:#ebd3d3; 
+} 
+.cont{ 
+    color:#ebd3d3; 
+} 
+.register{ 
+    color:#ebd3d3; 
+} 
+.cart 
+{ 
+    color:#ebd3d3; 
+ 
+} 
+.box-container{ 
+    margin-left: 20px; 
+} 
+ 
+</style> 
+ 
+</head> 
+<body> 
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <header class="header"> 
+            <a href="#" class="logo"><i class="fa fa-shopping-basket"></i>Stationary</a> 
+        <div class="navbar"> 
+            <a class="active" href="#"><i class="fa fa-fw fa-home"></i> Home</a> 
+            <a href="#" class="cont"><i class="fa fa-fw fa-envelope"></i> Contact</a> 
+            <a href="registration.html" class="register"><i class="fa fa-fw fa-user"></i> Register</a> 
+            <a href="#" class="cart"><i class="fa fa-shopping-cart"></i>Cart</a> 
+          </div> 
+ 
+    </header> 
+    <section class="home" id="home">
+         <div class="content"> 
+            <h5>School Stationary Collection</h5> 
+            <p>everyday goods to enhance your creativity</p> 
+            <a href="#" class="btn">Shop now</a>   
+            </div>       
+        </div> 
+    </section> 
+    <section class="new"> 
+        <h1><span>New</span> arrivals</h1> 
+        <div class="h"> 
+            <div class="n"> 
+              <div class="label">New</div> 
+              <img src="https://www.tinyminymo.com/cdn/shop/files/Magnetic-Robot-Mini-Night-Light-1_360x.png?v=1725966689">
+            </div> 
+            <div class="n"> 
+                <div class="label">New</div> 
+                <img
+                    src="https://www.tinyminymo.com/cdn/shop/products/Cute-Animal-Mini-Plnner-Diary_360x.jpg?v=1674134365"> 
+                </div> 
+            <div class="n"> 
+                <div class="label">New</div> 
+                <img src="https://www.tinyminymo.com/cdn/shop/files/Kawaii-Push-Eraser-7_360x.png?v=1710591958">
+        </div> 
+        <div class="n"> 
+            <div class="label">New</div> 
+                    <img src="https://www.tinyminymo.com/cdn/shop/files/3D-Series-Sanrio-Smiggle-Pouch-7_360x.jpg?v=1704805184">
+
+            </div> 
+            <div class="n"> 
+                <div class="label">New</div> 
+                <img
+                    src="https://www.tinyminymo.com/cdn/shop/files/Scented-Dessert-Memopad-23_360x.jpg?v=1718622887">
+ 
+            </div> 
+ 
+         
+        </div> 
+    </section> 
+    <section class="products" id="products"> 
+        <h1 class="heading"> our <span>Products</span> </h1>  
+        <div class="box-container"> 
+            <div class="box"> 
+                <img src="https://m.media-amazon.com/images/I/71sN96cLi7L.jpg" > 
+                <h3>Mini Notebook</h3> 
+                <h4>₹599</h4> 
+                <p>creative cartoon portable notebook</p> 
+                <div class="b"> 
+                <a href="placeorderform.html" class="btn"> Buy now</a> 
+                </div> 
+                 
+ 
+        </div> 
+        <div class="box"> 
+            <img src="https://m.media-amazon.com/images/I/51B3ZraX9ZL._AC_UY1100_.jpg"> 
+            <h3>pencil case</h3> 
+            <h4>₹399</h4> 
+            <p>simple macroon large capacity pencil bag </p> 
+            <div class="b"> 
+            <a href="placeorderform.html" class="btn"> Buy now</a> 
+            </div> 
+ 
+    </div> 
+    <div class="box"> 
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Ju2gGPxAXZG-9k82rIxGOZmPq1sKQDN-kg&s">
+        <h3>Jet pens</h3> 
+        <h4>₹199</h4> 
+        <p>creative portable jet pens</p> 
+        <div class="b"> 
+        <a href="placeorderform.html" class="btn"> Buy now</a> 
+        </div> 
+ 
+</div> 
+<div class="box"> 
+    <img src="https://www.tinyminymo.com/cdn/shop/files/Long-Kuromi-Eraser_360x.png?v=1695992158">
+    <h3>Erasers</h3> 
+    <h4>₹70</h4> 
+    <p>Long Kuromi Eraser</p> 
+    <div class="b"> 
+    <a href="placeorderform.html" class="btn"> Buy now</a> 
+</div> 
+</div> 
+        </div> 
+     </section> 
+    </body> 
+</html> 
+ 

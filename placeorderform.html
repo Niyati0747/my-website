@@ -1,0 +1,115 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>placeorder</title> 
+    <style> 
+        body{ 
+            background-color:#eee; 
+        } 
+        .field{ 
+            width: 150px; 
+            height: 500px; 
+            background-color:white; 
+            color:black; 
+            justify-content: center; 
+            text-align: left; 
+            box-shadow:0 .1rem .2rem rgba(0,0,0,0.5);  
+        } 
+        .field h2{ 
+            text-align: center; 
+        } 
+        .field .btn { 
+            font-weight: bolder; 
+            padding: 3px; 
+             border: 0px; 
+            align-items: center; 
+            justify-content: center; 
+            font-size: larger; 
+            background-color:rgb(216, 216, 73); 
+            color: white; 
+        }  
+        .field .b{ 
+            text-align: center; 
+            background-color:rgb(216, 216, 73); 
+        } 
+        .box{ 
+            background-color:rgb(216, 216, 73); 
+            height:12px; 
+            width:550px; 
+            margin-top: 0px; 
+             margin-bottom: 15px; 
+        } 
+ 
+    </style> 
+    <script> 
+        function data() { 
+            var a = document.getElementById("n1").value; 
+            var b = document.getElementById("n2").value; 
+            var c = document.getElementById("n3").value; 
+            var d = document.getElementById("n4").value; 
+            var e = document.getElementById("n5").value; 
+            var f = document.getElementById("n6").value; 
+            var g = document.getElementById("n7").value; 
+            var h = document.getElementById("n8").value; 
+            var i = document.getElementById("n9").value; 
+             
+            if(b!=10) 
+        { 
+            alert("pleae enter 10 digits contact number:"); 
+            return false; 
+        } 
+         
+           else if(e!=6) 
+        { 
+            alert("please enter 6 digit password"); 
+            return false; 
+        }    
+       else if(h!=12) 
+        { 
+            alert("please enter 12 digit number"); 
+        } 
+        else{ 
+            return true; 
+        } 
+             
+    } 
+    </script> 
+</head> 
+<body> 
+ 
+     
+    <center text-align="left"> 
+    <form onclick="data()" action="v.html"> 
+        <fieldset class="field"> 
+            <div class="box"></div> 
+            <h2>Placeorder Form</h2> 
+            <form> 
+                Your Name: 
+                <input type="text"id="n1" required><br><br> 
+                Your contact number: 
+                <input type="text" id="n2" required><br><br> 
+                Email:<input type="email" id="n3" required><br><br> 
+                Address:<br> 
+                <textarea cols="50" rows="3" placeholder="Enter your adderess" id="n4" required> 
+                </textarea><br><br> 
+                Pincode: 
+                <input type="text" id="n5" required> <br><br> 
+                city: 
+                <input type="text" id="n6" required><br><br> 
+                state: 
+                <input type="text" id="n7" required><br><br> 
+                Credit card number: 
+                <input type="text" id="n8" required><br><br> 
+                <div class="b"> 
+                <input type="button" value="continue" class="btn" id="n9" required> 
+                 </div>        
+                 
+            </fieldset>   
+               
+            </form> 
+    </center> 
+  </body> 
+</html> 
+ 
